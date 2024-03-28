@@ -1,7 +1,10 @@
 Welcome to the robotstxt wiki!
 
-Frequently Asked Questions
---------------------------
+## Frequently Asked Questions
+
+### Can I block AI bots with robots.txt?
+
+Check out the [ai.robots.txt project](https://github.com/ai-robots-txt/ai.robots.txt) for some inspiration. 
 
 ### Can this module work if I have clean URLs disabled?
 
